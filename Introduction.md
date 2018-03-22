@@ -35,8 +35,9 @@ Directly instantiating a ThreadPoolExecutor with 10 threads, a keepAliveTime of 
 * workQueue
 * keepAliveTime
 * threadFactory
+ * rejectedExecutionHandler
 
-# rejectedExecutionHandler
+
 Using one of the factory methods available in the Executors class simply selects some default values for the above for you based on your inputs. Executors.newSingleThreadExecutor() creates a pool with a core size of 1, max size of 1, a keepAliveTime of 0ms (which means that the thread in the pool would stay alive unless explicitly closed), an unbounded LinkedBlockingQueue, the default threadFactory, and the default rejectedExecutionHandler.
 
 * Meanwhile, Executors.newFixedThreadPool(10) creates a pool with a core size of 10, max size of 10, a keepAliveTime of 0ms, an unbounded LinkedBlockingQueue, the default threadFactory, and the default rejectedExecutionHandler. 
